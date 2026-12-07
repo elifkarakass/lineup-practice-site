@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/old-about.html", "destination": "/moved-about.html", "statusCode": 301 },
+    { "source": "/moved-about.html", "destination": "/about.html", "statusCode": 301 }
+  ]
+}
