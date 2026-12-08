@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /private/
+
+Sitemap: https://lineup-practice-site.vercel.app/sitemap.xml

@@ -1,6 +1,29 @@
 {
   "redirects": [
-    { "source": "/old-about.html", "destination": "/moved-about.html", "statusCode": 301 },
-    { "source": "/moved-about.html", "destination": "/about.html", "statusCode": 301 }
+    {
+      "source": "/old-about.html",
+      "destination": "/moved-about.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/moved-about.html",
+      "destination": "/about.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-contact.html",
+      "destination": "/contact.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loop-a.html",
+      "destination": "/loop-b.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/loop-b.html",
+      "destination": "/loop-a.html",
+      "statusCode": 301
+    }
   ]
 }
